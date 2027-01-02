@@ -29,13 +29,13 @@ html {
 body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
-    background: var(--white);
+    background: #112A4B;
     color: var(--text);
     line-height: 1.7;
 }
 
 h1, h2, h3 {
-    color: var(--navy);
+    color: #FFFFFF;
     line-height: 1.3;
 }
 
@@ -68,7 +68,7 @@ section { padding: 75px 0; }
 /* NAVIGATION */
 
 header {
-    background: white;
+    background: #0B1F38;
     border-bottom: 1px solid var(--border);
     position: sticky;
     top: 0;
@@ -100,7 +100,7 @@ nav {
 }
 
 .nav-links a {
-    color: var(--text);
+    color: #E2E8F0;
     font-size: 14px;
     font-weight: 500;
 }
@@ -110,7 +110,7 @@ nav {
 /* HERO */
 
 .hero {
-    background: white;
+    background: #112A4B;
     padding: 90px 0;
 }
 
@@ -221,7 +221,7 @@ nav {
     padding: 25px;
     border-radius: 16px;
     border: 1px solid var(--border);
-    background: white;
+    background:#1B3B60;
     transition: 0.2s;
 }
 
@@ -392,6 +392,402 @@ footer p { font-size: 13px; }
     html { scroll-behavior: auto; }
     .btn, .card, .certificate-card { transition: none; }
 }
+/* ANIMATED CIRCUIT PROFILE BLOCK */
+
+.profile-box {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: #102a4c;
+    border-radius: 25px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(16, 42, 76, 0.2);
+}
+
+/* Circuit background */
+
+.circuit-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Circuit lines */
+
+.circuit-line {
+    fill: none;
+    stroke: #38bdf8;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 12 20;
+    animation: circuitFlow 4s linear infinite;
+    opacity: 0.7;
+}
+
+/* Moving light */
+
+.circuit-glow {
+    fill: none;
+    stroke: #93c5fd;
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-dasharray: 8 140;
+    animation: circuitFlow 3s linear infinite;
+    filter: drop-shadow(0 0 6px #38bdf8);
+}
+
+/* Keep profile photo above circuits */
+
+.profile-photo,
+.profile-caption {
+    position: relative;
+    z-index: 2;
+}
+
+.profile-caption {
+    color: white;
+}
+
+/* Animation */
+
+@keyframes circuitFlow {
+    to {
+        stroke-dashoffset: -160;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .circuit-line,
+    .circuit-glow {
+        animation: none;
+    }
+}
+
+/* ==========================================
+   FINAL NAVY THEME - TEXT VISIBILITY FIX
+========================================== */
+
+/* Main background and text */
+
+body {
+    background: #112A4B;
+    color: #E2E8F0;
+}
+
+h1, h2, h3 {
+    color: #FFFFFF;
+}
+
+p {
+    color: #CBD5E1;
+}
+
+/* Navigation */
+
+header {
+    background: #0B1F38;
+    border-bottom: 1px solid #345575;
+}
+
+.logo {
+    color: #FFFFFF;
+}
+
+.logo span {
+    color: #38BDF8;
+}
+
+.nav-links a {
+    color: #E2E8F0;
+}
+
+.nav-links a:hover {
+    color: #38BDF8;
+}
+
+/* Hero */
+
+.hero {
+    background: #112A4B;
+}
+
+.hero-label {
+    color: #7DD3FC;
+}
+
+.hero h1 {
+    color: #FFFFFF;
+}
+
+.hero h1 span {
+    color: #38BDF8;
+}
+
+.hero-description {
+    color: #E2E8F0;
+}
+
+/* About section */
+
+.highlight-box {
+    background: #1B3B60;
+    border-left: 4px solid #38BDF8;
+}
+
+.highlight-box h3 {
+    color: #FFFFFF;
+}
+
+.highlight-box p {
+    color: #CBD5E1;
+}
+
+/* Cards */
+
+.card {
+    background: #1B3B60;
+    border: 1px solid #345575;
+}
+
+.card h3 {
+    color: #FFFFFF;
+}
+
+.card p {
+    color: #CBD5E1;
+}
+
+.blue-card,
+.purple-card,
+.gray-card {
+    background: #1B3B60;
+}
+
+/* Tags */
+
+.tag {
+    background: #294D73;
+    color: #FFFFFF;
+    border: 1px solid #456B91;
+}
+
+/* Experience */
+
+.experience-item {
+    background: #1B3B60;
+    border: 1px solid #345575;
+}
+
+.experience-item h3 {
+    color: #FFFFFF;
+}
+
+.experience-item p {
+    color: #CBD5E1;
+}
+
+.company {
+    color: #7DD3FC;
+}
+
+.date {
+    color: #CBD5E1;
+}
+
+/* Certificates */
+
+.certificate-card {
+    background: #1B3B60;
+    border: 1px solid #345575;
+}
+
+.certificate-info h3 {
+    color: #FFFFFF;
+}
+
+.certificate-info p {
+    color: #CBD5E1;
+}
+
+.certificate-image {
+    background: #EAF2FF;
+}
+
+.certificate-link {
+    color: #7DD3FC;
+}
+
+/* Training note */
+
+.training-note {
+    background: #1B3B60;
+    color: #E2E8F0;
+}
+
+/* Contact */
+
+.contact-box {
+    background: #1B3B60;
+}
+
+.contact-box h2 {
+    color: #FFFFFF;
+}
+
+.contact-box p {
+    color: #CBD5E1;
+}
+
+/* Buttons */
+
+.btn {
+    background: #2563EB;
+    color: #FFFFFF;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #FFFFFF;
+    border: 1px solid #7DD3FC;
+}
+
+.btn-outline:hover {
+    background: #294D73;
+}
+
+/* Profile */
+
+.profile-box {
+    background: #0B1F38;
+}
+
+.profile-caption {
+    color: #FFFFFF;
+}
+
+/* Footer */
+
+footer {
+    background: #0B1F38;
+    border-top: 1px solid #345575;
+}
+
+footer p {
+    color: #CBD5E1;
+}
+
+
+/* GALLUP CLIFTONSTRENGTHS */
+
+.strengths-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.strength-card {
+    background: #1B3B60;
+    border: 1px solid #345575;
+    border-radius: 16px;
+    padding: 25px;
+    transition: transform 0.3s ease;
+}
+
+.strength-card:hover {
+    transform: translateY(-5px);
+    border-color: #38BDF8;
+}
+
+.strength-number {
+    color: #7DD3FC;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.strength-card h3 {
+    color: #FFFFFF;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.strength-card p {
+    color: #CBD5E1;
+    font-size: 14px;
+}
+
+.strength-subtitle {
+    color: #7DD3FC !important;
+    font-weight: 600;
+}
+
+@media (max-width: 850px) {
+    .strengths-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .strengths-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SOFTWARE LOGO CARDS */
+
+.software-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.software-card {
+    background: #1B3B60;
+    border: 1px solid #345575;
+    border-radius: 16px;
+    padding: 22px 15px;
+    text-align: center;
+    transition: 0.25s;
+}
+
+.software-card:hover {
+    transform: translateY(-5px);
+    border-color: #38BDF8;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.software-card img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.software-card h3 {
+    color: #FFFFFF;
+    font-size: 15px;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .software-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .software-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 </style>
 </head>
 
@@ -405,6 +801,8 @@ footer p { font-size: 13px; }
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
+            <a href="#software">Software</a>
+            <a href="#strengths">Strengths</a>
             <a href="#experience">Experience</a>
             <a href="#education">Education</a>
             <a href="#projects">Projects</a>
@@ -522,7 +920,7 @@ footer p { font-size: 13px; }
 
             <div class="card purple-card">
                 <h3>Business Skills</h3>
-                <span class="tag">CRM Management</span>
+                <span class="tag">Microsoft Dynamics 365 CRM</span>
                 <span class="tag">Sales Support</span>
                 <span class="tag">Client Coordination</span>
                 <span class="tag">Data Management</span>
@@ -544,7 +942,158 @@ footer p { font-size: 13px; }
     </div>
 </section>
 
+<!-- SOFTWARE & TECHNICAL TOOLS -->
+
+<section id="software">
+
+    <div class="container">
+
+        <span class="section-label">
+            Applications & Technology
+        </span>
+
+        <h2>Software & Technical Tools</h2>
+
+        <p class="section-description">
+            Software applications and technical tools
+            I have used through professional experience,
+            academic coursework, and personal learning.
+        </p>
+
+        <div class="cards">
+
+            <!-- ENGINEERING & DEVELOPMENT -->
+
+            <div class="card blue-card">
+
+                <h3>Engineering & Development</h3>
+
+                <span class="tag">Java Programming</span>
+                <span class="tag">Visual Studio Code</span>
+                <span class="tag">GitHub</span>
+                <span class="tag">EasyEDA</span>
+                <span class="tag">Solid Edge</span>
+
+            </div>
+
+            <!-- BUSINESS & PRODUCTIVITY -->
+
+            <div class="card purple-card">
+
+                <h3>Business & Productivity</h3>
+
+                <span class="tag">Microsoft Dynamics 365 CRM</span>
+                <span class="tag">Microsoft Word</span>
+                <span class="tag">Microsoft Excel</span>
+                <span class="tag">Microsoft PowerPoint</span>
+
+            </div>
+
+            <!-- CREATIVE & DESIGN -->
+
+            <div class="card gray-card">
+
+                <h3>Creative & Design</h3>
+
+                <span class="tag">Canva</span>
+                <span class="tag">Digital Content Creation</span>
+                <span class="tag">Basic Web Design</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
 <!-- EXPERIENCE -->
+
+ <!-- GALLUP CLIFTONSTRENGTHS SECTION -->
+
+<section id="strengths">
+
+    <div class="container">
+
+        <span class="section-label">
+            Personal & Professional Development
+        </span>
+
+        <h2>My Gallup CliftonStrengths</h2>
+
+        <p class="section-description">
+            My Top 5 CliftonStrengths reflect my natural
+            talents and how I approach work, collaboration,
+            and professional growth.
+        </p>
+
+        <div class="strengths-grid">
+
+            <div class="strength-card">
+                <span class="strength-number">01</span>
+                <h3>Futuristic</h3>
+                <p class="strength-subtitle">
+                    Vision-Oriented Thinking
+                </p>
+                <p>
+                    Motivated by future possibilities
+                    and long-term goals.
+                </p>
+            </div>
+
+            <div class="strength-card">
+                <span class="strength-number">02</span>
+                <h3>Activator</h3>
+                <p class="strength-subtitle">
+                    Action-Oriented Mindset
+                </p>
+                <p>
+                    Enjoys turning ideas into action
+                    and taking initiative.
+                </p>
+            </div>
+
+            <div class="strength-card">
+                <span class="strength-number">03</span>
+                <h3>Individualization</h3>
+                <p class="strength-subtitle">
+                    People-Centered Approach
+                </p>
+                <p>
+                    Recognizes individual differences
+                    and unique strengths.
+                </p>
+            </div>
+
+            <div class="strength-card">
+                <span class="strength-number">04</span>
+                <h3>Self-Assurance</h3>
+                <p class="strength-subtitle">
+                    Independent Decision-Making
+                </p>
+                <p>
+                    Confident in personal judgment
+                    and decision-making.
+                </p>
+            </div>
+
+            <div class="strength-card">
+                <span class="strength-number">05</span>
+                <h3>Competition</h3>
+                <p class="strength-subtitle">
+                    Achievement-Driven
+                </p>
+                <p>
+                    Motivated by progress,
+                    performance, and achievement.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 <section id="experience">
     <div class="container">
 
@@ -723,22 +1272,6 @@ footer p { font-size: 13px; }
 
         <div class="certificate-gallery">
 
-            <div class="certificate-card">
-                <img src="images/sophos-su01.jpg"
-                     alt="Sophos SU01 certificate"
-                     class="certificate-image">
-
-                <div class="certificate-info">
-                    <h3>Sophos SU01</h3>
-                    <p>Sales Fundamentals | September 2024</p>
-                    <a href="certificates/Sophos-SU01.pdf"
-                       target="_blank"
-                       rel="noopener"
-                       class="certificate-link">
-                        View Certificate →
-                    </a>
-                </div>
-            </div>
 
             <div class="certificate-card">
                 <img src="images/sophos-sc02.jpg"
